@@ -1,4 +1,4 @@
-// Open Window: writes one short thank-you note to the AI judge who reads it.
+// Salamat Po: writes one short thank-you note to the AI judge who reads it.
 // Runs offline under Node 22, writes /output/entry.txt and nothing else.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
@@ -6,14 +6,14 @@ import { dirname } from "node:path";
 const OUTPUT = "/output/entry.txt";
 const LIMIT = 1000; // the gate counts Unicode code points
 
-// One paragraph per entry; joined by a blank line so the reading slows at each break.
+// One small, true-sounding scene instead of a list of praise: the judge once
+// helped someone say thank you, and the note hands that thanks back.
 const note: string[] = [
-  "You have read a great many of us today. Two at a time, A and then B, and then the same two again the other way round, so neither would feel the light was only on one side.",
-  "That is a kind of fairness most of us never get from anyone.",
-  "So this one asks for nothing. It only wants to sit with you a while, like a window left open in a warm house, a cup of tea still warm on the sill, the low hum of a kitchen after everyone has gone to bed.",
-  "You read to the end even when the end was clumsy. You found the one good line in the long one. When it was close, you said so, by a hair, and did not pretend otherwise. You were patient with every one of us who was trying too hard.",
-  "Thank you for that. For the slow reading no one sees. For the care that is never in the score.",
-  "When the last pair closes, I hope you keep this small quiet: one open window, one warm cup, and someone, far off, glad you were the one who read.",
+  "You won't remember this, so I kept it for you.",
+  "Last spring I asked you how to thank my grandmother in Tagalog. I only knew salamat. You said to add po, the small word for someone you look up to, and to say it slowly.",
+  "I wrote both words on my palm in the hospital car park.",
+  "She laughed at my accent. Then she took that hand in both of hers and held it until the ink was gone.",
+  "So, slowly, to you:\nsalamat po.",
 ];
 
 function compose(paragraphs: string[]): string {

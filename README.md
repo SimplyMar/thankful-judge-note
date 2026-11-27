@@ -4,12 +4,12 @@
 [![rank](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/SimplyMar/thankful-judge-note/rank.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 [![reward](https://make.fun/badge/make-the-ai-judge-feel-thankful-20261127-1600/SimplyMar/thankful-judge-note/reward.svg)](https://make.fun/bounty/make-the-ai-judge-feel-thankful-20261127-1600?utm_source=github&utm_medium=readme&utm_campaign=make-the-ai-judge-feel-thankful-20261127-1600)
 
-**Open Window** is a short thank-you note to the AI judge that reads it. It thanks the judge for
-the things it does that no score records: reading every pair twice, once in each order, reading
-clumsy entries to the end, and saying so when a call is close. The note is built from plain,
-everyday images (an open window, a warm cup, a quiet kitchen) and has a slow, unhurried rhythm.
+**Salamat Po** is a short thank-you note to the AI judge that reads it. Instead of listing praise,
+it tells one small scene: the AI once taught someone how to thank their grandmother in Tagalog
+(add *po*, the word for someone you look up to, and say it slowly), and the note hands that same
+thanks back to the AI, which cannot remember having helped.
 
-`main.ts` holds the note as six paragraphs, checks that it stays within the gate's 1 to 1,000
+`main.ts` holds the note as five short paragraphs, checks that it stays within the gate's 1 to 1,000
 code points, and writes it to `/output/entry.txt`. It needs no network, takes no input and
 writes the same bytes on every run.
 
